@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** [(https://gamma.app/docs/Comercio-Exterior-y-Normativa-de-AdmisionCobro-rx0a1cchscfcwkz)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)

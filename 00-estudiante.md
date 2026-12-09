@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** SILVERO DALMA FLORENCIA
+- **Tecnicatura:** Comercio Exterior 
+- **Cohorte / turno:** INTENSIVO
+- **Fecha:** 09/12/2026
